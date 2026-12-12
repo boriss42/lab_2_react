@@ -1,19 +1,23 @@
 ﻿function Experience() {
-    return (
-        <section>
-            <h2>Досвід роботи</h2>
-            <h3>Студент-практикант</h3>
-            <p>[06, 2025 - 09, 2025]</p>
-            <p>
-                <strong>Обов'язки:</strong>
-            </p>
-            <ol>
-                <li>Розробка базової структури веб-сторінок за допомогою HTML.</li>
-                <li>Використання системи контролю версій Git.</li>
-                <li>Робота з формами, таблицями та семантичними тегами.</li>
-            </ol>
-        </section>
-    );
+  return (
+    <section className="bg-white p-6 rounded-xl shadow-md border border-slate-200 hover:shadow-lg transition-shadow">
+      <h2 className="text-2xl font-semibold text-slate-800 border-b border-slate-200 pb-2 mb-3">
+        Досвід роботи
+      </h2>
+      <div className="flex flex-wrap justify-between items-baseline mb-2">
+        <h3 className="text-lg font-medium text-sky-700">Студент-практикант</h3>
+        <span className="text-sm text-slate-500 font-mono">
+          [06, 2025 - 09, 2025]
+        </span>
+      </div>
+      <p className="font-semibold text-slate-700 mb-2">Обов'язки:</p>
+      <ol className="list-decimal list-inside space-y-1 text-slate-600">
+        <li>Розробка базової структури веб-сторінок за допомогою HTML.</li>
+        <li>Використання системи контролю версій Git.</li>
+        <li>Робота з формами, таблицями та семантичними тегами.</li>
+      </ol>
+    </section>
+  );
 }
 
 export default Experience;
